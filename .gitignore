@@ -1,0 +1,81 @@
+# env file
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+
+# Editor/IDE
+.vscode/
+
+## Go
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Test binary, built with `go test -c`
+*.test
+
+# Code coverage profiles and other test artifacts
+*.out
+coverage.html
+coverage.txt
+coverage.xml
+*.coverprofile
+profile.cov
+
+# Go workspace file
+go.work
+go.work.sum
+
+## Node
+
+# Compiled / build
+build/Release
+.next
+dist
+out
+.output
+
+# Dependency directories
+.cache
+.parcel-cache
+node_modules/
+web_modules/
+
+# cache
+*.tsbuildinfo
+.npm
+.eslintcache
+.stylelintcache
+.svelte-kit/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn 
+.yarn-integrity
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Vite files
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.vite/
+
+
+## Personal
+HARNESS_SETUP.md

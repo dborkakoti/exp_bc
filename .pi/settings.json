@@ -1,0 +1,10 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultTools": ["read", "bash"],
+  "defaultThinkingLevel": "off",
+  "enableSkillCommands": true,
+  "notices": {
+    "cacheMisses": true,
+    "compactionCosts": true
+  }
+}
